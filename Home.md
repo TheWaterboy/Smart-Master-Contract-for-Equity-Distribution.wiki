@@ -22,7 +22,9 @@ New Jersey was the first state to adopt an "enabling" corporate law, with the go
 The end of the 19th century saw the emergence of holding companies and corporate mergers creating larger corporations with dispersed shareholders. Countries began enacting anti-trust laws to prevent anti-competitive practices and corporations were granted more legal rights and protections. The 20th century saw a proliferation of laws allowing for the creation of corporations by registration across the world, which helped to drive economic booms in many countries before and after World War I. Another major post World War I shift was toward the development of conglomerates, in which large corporations purchased smaller corporations to expand their industrial base.
 
 Starting in the 1980s, many countries with large state-owned corporations moved toward privatization, the selling of publicly owned (or 'nationalised') services and enterprises to corporations. Deregulation (reducing the regulation of corporate activity) often accompanied privatization as part of a laissez-faire policy.
-Source wikipedia
+Source Wikipedia.
+
+Fast forward to the [digital revolution](https://en.wikipedia.org/wiki/Digital_Revolution) 
 
 
 
