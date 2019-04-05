@@ -15,7 +15,14 @@ The growth of the European chartered joint-stock company come to an abrupt halt 
 The most significant provision read:
 _All undertakings ... presuming to act as a corporate body ... raising ... transferrable stock ... transferring ... shares in such stock ..., either by Act of Parliament or any charter from the Crown, ... and acting under any charter ... for raising a capital stock ... not intended ... by such charter ... and all acting ... under any obsolete charter ... for ever be deemed illegal and void  _  
 
-Under the terms of the act, the Royal Exchange Assurance Corporation and the London Assurance Corporation were granted charters to write marine insurance. Until 1824, they remained the only joint-stock firms with such a charter.
+Under the terms of the act, the Royal Exchange Assurance Corporation and the London Assurance Corporation were granted charters to write marine insurance. Until 1824, they remained the only joint-stock firms with such a charter. From there with the industrial revolution, we went through the next, crucial development, then, was the Limited Liability Act 1855, passed at the behest of the then Vice President of the Board of Trade, Mr. Robert Lowe. This allowed investors to limit their liability in the event of business failure to the amount they invested in the company – shareholders were still liable directly to creditors, but just for the unpaid portion of their shares. (The principle that shareholders are liable to the corporation had been introduced in the Joint Stock Companies Act 1844). 
+
+New Jersey was the first state to adopt an "enabling" corporate law, with the goal of attracting more business to the state,[37] in 1896. In 1899, Delaware followed New Jersey's lead with the enactment of an enabling corporate statute, but Delaware only became the leading corporate state after the enabling provisions of the 1896 New Jersey corporate law were repealed in 1913.[36]
+
+The end of the 19th century saw the emergence of holding companies and corporate mergers creating larger corporations with dispersed shareholders. Countries began enacting anti-trust laws to prevent anti-competitive practices and corporations were granted more legal rights and protections. The 20th century saw a proliferation of laws allowing for the creation of corporations by registration across the world, which helped to drive economic booms in many countries before and after World War I. Another major post World War I shift was toward the development of conglomerates, in which large corporations purchased smaller corporations to expand their industrial base.
+
+Starting in the 1980s, many countries with large state-owned corporations moved toward privatization, the selling of publicly owned (or 'nationalised') services and enterprises to corporations. Deregulation (reducing the regulation of corporate activity) often accompanied privatization as part of a laissez-faire policy.
+Source wikipedia
 
 
 
