@@ -5,7 +5,9 @@
 _If the mother of all evil is speculation, the father is deflation, if they form a couple and have a son it will be on depression period._
 
 ## Introduction
- 
+The modern root of corporation starts in 1602 with the established Dutch East India Company "VOC" as a joint-stock chartered company to create a powerful conglomerate with a government-directed amalgamation of several rival Dutch trading companies to take control of the maritime trade flow in the East Indies. Before establishing the VOC Dutch marchand was financing East Indies voyage on a per case basis with all the risk involved like piracy, deceased, storm, the net benefit of charter was for spreading the risk accross many voyage. Almost 10 years later the VOC established world's first important stock exchange — a roofless courtyard in Amsterdam — providing more liquidity to the merchant for building ship for further exploration in the East Indies with the highly profitable spice trade. The Dutch keep innovating with forward contract, derivative, short selling and is subsequent ban providing the first capital market with a glimpse of regulation.
+
+    
 
 
 
