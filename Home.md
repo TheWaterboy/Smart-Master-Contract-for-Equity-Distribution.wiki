@@ -27,7 +27,7 @@ Source Wikipedia.
 Fast forward to the [digital revolution](https://en.wikipedia.org/wiki/Digital_Revolution), corporate law evolution doesn't keep up with the technology revolution 1950-present  nor capital market innovation 1970-present[(financial crisis 2007-2008)](https://en.wikipedia.org/wiki/Financial_crisis_of_2007%E2%80%932008). On the same token, the web economy enter is the fourth evolution phase, in crescendo, we have the information web 1992-1998, the social web 1999-2009, the [service web](https://www.goldmansachs.com/insights/pages/paradigm-shifts-in-software.html) 2010-present, next phase is the value web. 
 
 _**The Roaring Twenties 2.0 are just around the corner, buckle up "player one"**_
-_Bruno Cecchini_
+
 
 ## Today Problem 
 
