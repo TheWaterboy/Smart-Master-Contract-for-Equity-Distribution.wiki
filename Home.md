@@ -30,7 +30,9 @@ _**The Roaring Twenties 2.0 is just around the corner, buckle up "player one"**_
 
 
 ## Today Problem 
-The working class as no skin in the game and when they do their skin get scalped by the gig economy.  
+The working class as no skin in the game and when they do their skin get scalped by the gig economy. On [Uber IPO, drivers will receive $300M USD](https://mashable.com/video/episode-one-good-day-westeros/), that seems generous at first glance but that represents only 0.06% of their intrinsic value. Juno did try to get a better deal for their driver with 50% equity ownership split, but everything fell apart when Juno get acquired by Gett for $200M USD and now they face a [class action lawsuit](https://www.recode.net/2017/6/19/15832238/juno-gett-securities-fraud-drivers-lawsuit) by their driver for securities fraud.
+
+       
 
 
 
