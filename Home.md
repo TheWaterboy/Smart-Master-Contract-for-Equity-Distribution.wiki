@@ -29,7 +29,11 @@ _**The Roaring Twenties 2.0 is just around the corner, buckle up "player one"**_
 ## Today Problem 
 The working class as no skin in the game and when they do their skin get scalped by the gig economy. On [Uber IPO, drivers will receive $300M USD](https://mashable.com/video/episode-one-good-day-westeros/), that seems generous at first glance but that represents only 0.06% of their intrinsic value. Juno did try to get a better deal for their driver with 50% equity ownership split, but everything fell apart when Juno get acquired by Gett for $200M USD and now they face a [class action lawsuit](https://www.recode.net/2017/6/19/15832238/juno-gett-securities-fraud-drivers-lawsuit) by their driver for securities fraud.
 
-Thinking about the ICOs market we notice a few problems, the first one been investor protection which is not existent, the second biggest problem is about their bad Gini ratio in general. When we look at the real world the picture doesn't get rosier, all over the world we publicize the loss and privatize the profit which increases the gap between the rich and the poor. 
+When we look at the world economy wealth distribution hierarchy is not really hard to understand the problem, we have the super-rich, the wealthy, the institutional, the professional,50 feet of crap and after we got the working class. At the end of the days, we end up with a society that publicizes the loss and privatize the profit which increases the gap between the rich and the poor.
+
+Thinking about the ICOs market we notice a few problems, the first one been investor protection which is not existent, the second biggest problem is about their bad Gini ratio in general. see below statement from ICO white paper
+
+_All participants must understand and accept that xyz tokens do not represent or confer any ownership right or stake, share, security, or equivalent rights, or any right to receive future revenue shares, intellectual property rights or any other form of participation in or relating to xyz Coin and its corporate affiliates._
 
 **_If the mother of all evil is speculation, the father is deflation, if they form a couple and have a son it will be on depression period._**
 _Bruno Cecchini_
