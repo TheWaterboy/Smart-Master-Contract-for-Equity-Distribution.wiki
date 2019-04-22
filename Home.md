@@ -31,7 +31,7 @@ The working class as no skin in the game and when they do their skin get scalped
 
 When we look at the world economy wealth distribution hierarchy is not really hard to understand the problem, we have the super-rich, the wealthy, the institutional, the professional,50 feet of crap and after we got the working class. At the end of the days, we end up with a society that publicizes the loss and privatize the profit which increases the gap between the rich and the poor.
 
-Thinking about the ICOs market we notice a few problems, the first one been investor protection which is not existent, the second biggest problem is about their bad Gini ratio in general. see below statement from ICO white paper
+Thinking about the ICOs market we notice a few problems, the first one been investor protection which is not existent, the second biggest problem is about their bad Gini ratio in general. See below statement from an ICO white paper;
 
 _All participants must understand and accept that xyz tokens do not represent or confer any ownership right or stake, share, security, or equivalent rights, or any right to receive future revenue shares, intellectual property rights or any other form of participation in or relating to xyz Coin and its corporate affiliates._
 
