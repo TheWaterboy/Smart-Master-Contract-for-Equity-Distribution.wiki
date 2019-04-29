@@ -1,4 +1,4 @@
-#  Smart"Master" Contract For Equity Distribution
+![The global wealth pyramid](https://www.google.com/search?q=pyramid+of+wealth&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiGzPTE1PXhAhUP0FkKHeUCCw0Q_AUIDigB&biw=1680&bih=939#imgrc=8VHIK6nsPnGv5M:)#  Smart"Master" Contract For Equity Distribution
 
 **Abstract.** Our goal is to set a new global standard for security token offerings (STOs) mostly issued equity offerings (IEOs) to provide an adaptative business logic workflow for equity distribution life cycle for all stakeholders with full compliance toolset regarding local jurisdiction. Versatility is key, we need to provide a global standard that could be used by SMEs, start-up, and consortia, we need to build a better gig economy and that start by the Smart "Master" Contract (SMC*).    
 
