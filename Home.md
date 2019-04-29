@@ -23,7 +23,7 @@ Source Wikipedia.
 
 Fast forward to the [digital revolution](https://en.wikipedia.org/wiki/Digital_Revolution), corporate law evolution doesn't keep up with the technology revolution 1950-present  nor capital market innovation 1970-present[(financial crisis 2007-2008)](https://en.wikipedia.org/wiki/Financial_crisis_of_2007%E2%80%932008). On the same token, the web economy enter is the fourth evolution phase, in crescendo, we have the information web 1992-1998, the social web 1999-2009, the [service web](https://www.goldmansachs.com/insights/pages/paradigm-shifts-in-software.html) 2010-present, next phase is the value web. 
 
-_**The Roaring Twenties 2.0 is just around the corner, buckle up "player one"**_
+> The Roaring Twenties 2.0 is just around the corner, buckle up "player one"
 
 
 ## Today Problem 
@@ -35,8 +35,7 @@ Thinking about the ICOs market we notice a few problems, the first one been inve
 
 _All participants must understand and accept that xyz tokens do not represent or confer any ownership right or stake, share, security, or equivalent rights, or any right to receive future revenue shares, intellectual property rights or any other form of participation in or relating to xyz Coin and its corporate affiliates._
 
-**_If the mother of all evil is speculation, the father is deflation, if they form a couple and have a son it will be on depression period._**
-_Bruno Cecchini_
+> > If the mother of all evil is speculation, the father is deflation, if they form a couple and have a son it will be on depression period.
 
        
 
