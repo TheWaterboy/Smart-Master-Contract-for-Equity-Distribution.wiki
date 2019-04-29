@@ -1,4 +1,4 @@
-![The global wealth pyramid](https://www.google.com/search?q=pyramid+of+wealth&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiGzPTE1PXhAhUP0FkKHeUCCw0Q_AUIDigB&biw=1680&bih=939#imgrc=8VHIK6nsPnGv5M:)#  Smart"Master" Contract For Equity Distribution
+#  Smart"Master" Contract For Equity Distribution
 
 **Abstract.** Our goal is to set a new global standard for security token offerings (STOs) mostly issued equity offerings (IEOs) to provide an adaptative business logic workflow for equity distribution life cycle for all stakeholders with full compliance toolset regarding local jurisdiction. Versatility is key, we need to provide a global standard that could be used by SMEs, start-up, and consortia, we need to build a better gig economy and that start by the Smart "Master" Contract (SMC*).    
 
@@ -30,6 +30,7 @@ Fast forward to the [digital revolution](https://en.wikipedia.org/wiki/Digital_R
 The working class as no skin in the game and when they do their skin get scalped by the gig economy. On [Uber IPO, drivers will receive $300M USD](https://mashable.com/video/episode-one-good-day-westeros/), that seems generous at first glance but that represents only 0.06% of their intrinsic value. Juno did try to get a better deal for their driver with 50% equity ownership split, but everything fell apart when Juno get acquired by Gett for $200M USD and now they face a [class action lawsuit](https://www.recode.net/2017/6/19/15832238/juno-gett-securities-fraud-drivers-lawsuit) by their driver for securities fraud.
 
 When we look at the world economy wealth distribution hierarchy is not really hard to understand the problem, we have the super-rich, the wealthy, the institutional, the professional,50 feet of crap and after we got the working class. At the end of the days, we end up with a society that publicizes the loss and privatize the profit which increases the gap between the rich and the poor.
+![The global wealth pyramid](https://www.google.com/search?q=pyramid+of+wealth&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiGzPTE1PXhAhUP0FkKHeUCCw0Q_AUIDigB&biw=1680&bih=939#imgrc=8VHIK6nsPnGv5M:
 
 Thinking about the ICOs market we notice a few problems, the first one been investor protection which is not existent, the second biggest problem is about their bad Gini ratio in general. See below statement from an ICO white paper;
 
