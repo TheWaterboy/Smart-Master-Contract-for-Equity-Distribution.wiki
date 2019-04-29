@@ -37,7 +37,7 @@ _All participants must understand and accept that xyz tokens do not represent or
 
 > > If the mother of all evil is speculation, the father is deflation, if they form a couple and have a son it will be on depression period.
 
-       
+The rule about accredited investor for equity crowdfunding is a leg of the [1720 Bubble Act](https://en.wikipedia.org/wiki/Bubble_Act), today reality VC don't want the competition from the retail investor at the seed round because we all know that is a lot easier to dump their position on them at the IPO exit with great marketing fanfare.             
 
 
 
