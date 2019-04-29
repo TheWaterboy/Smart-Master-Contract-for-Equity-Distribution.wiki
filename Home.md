@@ -41,9 +41,13 @@ _All participants must understand and accept that xyz tokens do not represent or
 
 The rule about accredited investor for equity crowdfunding is a leg of the [1720 Bubble Act](https://en.wikipedia.org/wiki/Bubble_Act), today reality VC don't want the competition from the retail investor at the seed round because we all know that is a lot easier to dump their position on them at the IPO exit with great marketing fanfare.             
 
-Bad incentivization like stock-option that produce a short-sighted mentality at the management level that focuses on short term stock price appreciation at the expense of the broader mission is an area of concern. Abigal Disney is 100% correct when she says that the compensation at the executive level is just "insane", see [Abigail Disney, Walt's Grandniece, Calls Bob Iger's $65 Million Compensation 'Insane'](http://fortune.com/2019/04/22/abigail-disney-bob-iger-salary-insane/). 
+Bad incentivization like stock-option that produce a short-sighted mentality at the management level that focuses on short term stock price appreciation at the expense of the broader mission is an area of concern. Abigal Disney is 100% correct when she says that the compensation at the executive level is just "insane", see [Abigail Disney, Walt's Grandniece, Calls Bob Iger's $65 Million Compensation 'Insane'](http://fortune.com/2019/04/22/abigail-disney-bob-iger-salary-insane/).
 
+On the technological side, we don't see a major problem, some improvement has to be made is no doubt that, but nothing major, [GREED](https://www.youtube.com/watch?v=6Da1tDKFfno) is by far our biggest problem.
+
+ 
 ## Solution 
+
        
 
     
