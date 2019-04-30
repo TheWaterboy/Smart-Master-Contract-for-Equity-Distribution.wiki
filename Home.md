@@ -47,7 +47,7 @@ On the technological side, we don't see a major problem, some improvement has to
 
  
 ## Solution 
-
+Our goal is to set a new global token standard for security token offerings (STOs) mostly issued equity offerings (IEOs) to provide an adaptative business logic workflow for equity distribution for all stakeholders with full regulatory compliance from stock certificate, stock compensation, initial offering (crowdfunding/VCs) to trading on a secondary exchange or public exchange. 
        
 
     
