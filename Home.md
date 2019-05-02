@@ -47,10 +47,22 @@ On the technological side, we don't see a major problem, some improvement has to
 
  
 ## Solution 
-Our goal is to set a new global token standard for security token offerings (STOs) mostly issued equity offerings (IEOs) to provide an adaptative business logic workflow for equity distribution for all stakeholders with full regulatory compliance from stock certificate, stock compensation, initial offering (crowdfunding/VCs) to trading on a secondary exchange or public exchange. Before digging the SMC*IEO spec is important to understand the consensus because without consensus any project is dead on arrival.
+Our goal is to set a new global token standard for security token offerings (STOs) mostly issued equity offerings (IEOs) to provide an adaptative business logic workflow for equity distribution for all stakeholders with full regulatory compliance from stock certificate, stock compensation, initial offering (crowdfunding/VCs) to trading on a secondary exchange or public exchange. Before digging the SMC*IEO spec is important to understand the role of consensus because without consensus any project is dead on arrival.
 
 ### Consensus    
-       
+The consensus fundamental trifecta key for the real economy or crypto economy which is, in reality, the extension of the real economy, is proof of work, proof of stake and proof of trust.
+
+**Proof of Work**
+Into the real economy, the worker provides time and effort for wage incentivization, that is distributed dynamically via “bonus” or statistically via “constant payday” on a defined time period for the reward function, (PoW) is local.
+
+In [Bitcoin proof of work](https://en.bitcoin.it/wiki/Proof_of_work) provide incentivization for miners to secure the network through computational difficulty effort adjustment to find the next block. Basically bitcoin use PoW as a consensus for providing a decentralized peer to peer cash exchange service. 
+
+**Proof of Stake**
+Inside a real economy when we receive a payday we pay taxes and contribute to insurance, pension fund, syndicate, etc. . . to have a form of global aliveness coverage. Into the big scheme of the corporate world or politic your stake defines your voting power, (PoS) is global.
+
+Inside cryptoland, cryptocurrency like [EOS,Dash,Cosmos](https://ambcrypto.com/after-eos-and-dash-proof-of-stake-cryptocurrency-cosmos-ranks-third-with-regard-to-usd-staked/) uses the different variance of [proof of stake](https://lisk.io/academy/blockchain-basics/how-does-blockchain-work/proof-of-stake), what they have common is a voting process based on coin staking to validate a transaction or protocol upgrade. 
+
+     
 
     
 
