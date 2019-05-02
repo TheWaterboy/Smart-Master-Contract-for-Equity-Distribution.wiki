@@ -60,7 +60,8 @@ In [Bitcoin proof of work](https://en.bitcoin.it/wiki/Proof_of_work) provide inc
 **Proof of Stake**
 Inside a real economy when we receive a payday we pay taxes and contribute to insurance, pension fund, syndicate, etc. . . to have a form of global aliveness coverage. Into the big scheme of the corporate world or politic your stake defines your voting power, (PoS) is global.
 
-Inside cryptoland, cryptocurrency like [EOS,Dash,Cosmos](https://ambcrypto.com/after-eos-and-dash-proof-of-stake-cryptocurrency-cosmos-ranks-third-with-regard-to-usd-staked/) uses the different variance of [proof of stake](https://lisk.io/academy/blockchain-basics/how-does-blockchain-work/proof-of-stake), what they have common is a voting process based on coin staking to validate a transaction or protocol upgrade. 
+Inside cryptoland, cryptocurrency like [EOS,Dash,Cosmos](https://ambcrypto.com/after-eos-and-dash-proof-of-stake-cryptocurrency-cosmos-ranks-third-with-regard-to-usd-staked/) uses the different variance of [proof of stake](https://lisk.io/academy/blockchain-basics/how-does-blockchain-work/proof-of-stake), what they have common is a voting power process based on coin staking to validate block or protocol upgrade. 
+
 
      
 
