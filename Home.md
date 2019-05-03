@@ -87,6 +87,9 @@ Inside any consensus, we have two states, the global states that express the gen
 * Board meeting schedule with voting rights
 
 **Proof of Value;** is a reference to the energy flow deployed per work unit by the participant to capture the space set in motion reflexive with the corporate mission statement.
+* Equity distribution weigthed_% by stakeholders selection 
+* Equity distribution weigthed_% by divisions selection 
+
 
 **Proof of Activity;** all stakeholders has to contribute a purposeful activity on the network to capture the value in space and time that contribute to the emotional states of the network.
 
