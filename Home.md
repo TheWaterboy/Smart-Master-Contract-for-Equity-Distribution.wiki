@@ -92,6 +92,10 @@ Inside any consensus, we have two states, the global states that express the gen
 
 
 **Proof of Activity;** all stakeholders has to contribute a purposeful activity on the network to capture the value in space and time that contribute to the emotional states of the network.
+* Hearing process starts at 2s years for next MC* rollout 
+* Voting process finish at the 3rd years for next MC* rollout
+* Other proxies, ex; poison pill to resist the hostile take over bid  
+* At the 4th year, the next MC* rollout start with is new business logic
 
 **Proof of Randomness;** uncertainty principle is the only certainty, inside any distributed protocol we always have a random variable into our blind spot, the best we could do is to leverage this random variable to reduce the influence on observation.
 
