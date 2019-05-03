@@ -78,7 +78,20 @@ Inside any consensus, we have two states, the global states that express the gen
 > There are not more than five cardinal tastes, yet combinations of
 > them yield more flavors than can ever be tasted.”
 
- 
+**Proof of Importance **; refer to what matter for stakeholders to enable a comprehensive workflow with a common global view that should be shared with all stakeholders.
+* Time duration SMC*IEO (4 years) 
+* Cap table for quarterly share_% distribution 
+* Share class structure with voting power
+* Other proxies like dividend, poison pill, etc..
+* Board meeting schedule with voting rights
+
+**Proof of Value;** is a reference to the energy flow deployed per work unit by the participant to capture the space set in motion reflexive with Festo mission statement aka the (proof of importance) what matters to stakeholders.
+
+**Proof of Activity;** all stakeholders has to contribute a purposeful activity on the network to capture the value in space and time that contribute to the emotional states of the network.
+
+**Proof of Randomness;** uncertainty principle is the only certainty, inside any distributed protocol we always have a random variable into our blind spot, the best we could do is to leverage this random variable to reduce the influence on observation.
+
+**Proof of Distribution;** in a nutshell, we centralize the mission, decentralize the workflow and distribute the input/output inside a constant feedback loop to enforce the bias.  
 
     
 
