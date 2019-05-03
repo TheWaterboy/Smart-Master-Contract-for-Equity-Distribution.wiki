@@ -67,8 +67,8 @@ Inside the real economy, trust is maintained by a set of constraint rule with a 
 
 Trust function for validating data set is more effective with distributed ledger technology, ex; [Ripple](https://ripple.com/) use of "PBFT" Practical Byzantine Fault Tolerance, with "UNL" Unique Node List (know actors) to improve the remittance payment industry.
 
-
-
+### Consensus SMC*IEO 
+Inside any consensus, we have two states, the global states that express the general observation for all stakeholders and the partial states that self-reference the observation of the stakeholders. To keep thing simple we will focus on the five subscores of the economic consensus trifecta and discard proof of reflexiveness (PoRx*) and show what needs to be expressed inside the global states to reach consensus for SMC*IEO.   
 
      
 
