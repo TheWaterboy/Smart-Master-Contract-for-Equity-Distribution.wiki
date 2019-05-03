@@ -65,7 +65,7 @@ Inside cryptoland, cryptocurrency like [EOS,Dash,Cosmos](https://ambcrypto.com/a
 **Proof of Trust**
 Inside the real economy, trust is maintained by a set of constraint rule with a dedicated organization that enforces those rule. Ex: governments sell IOUs (debt obligation) to distribute the risk across all stakeholders with the possibility to buy protection through credit default swaps, central banker play a key in market stability, (PoT) is universal.
 
-Trust function for validating data set is more effective with distributed ledger technology, ex; Ripple use of "PBFT" Practical Byzantine Fault Tolerance, with "UNL" Unique Node List (know actors) to improve the remittance payment industry.
+Trust function for validating data set is more effective with distributed ledger technology, ex; [Ripple](https://ripple.com/) use of "PBFT" Practical Byzantine Fault Tolerance, with "UNL" Unique Node List (know actors) to improve the remittance payment industry.
 
 
 
