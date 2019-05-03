@@ -79,7 +79,8 @@ Inside any consensus, we have two states, the global states that express the gen
 > them yield more flavors than can ever be tasted.”
 
 **Proof of Importance;** refer to what matter for stakeholders to enable a comprehensive workflow with a common global view that should be shared with all stakeholders.
-* Time duration SMC*IEO (4 years) 
+* Time duration SMC*IEO (4 years)
+* Number of outstanding shares being issued 
 * Cap table for quarterly share_% distribution 
 * Share class structure with voting power
 * Other proxies like dividend, poison pill, etc..
