@@ -70,13 +70,13 @@ Trust function for validating data set is more effective with distributed ledger
 ### SMC*IEO Consensus 
 Inside any consensus, we have two states, the global states that express the general observation for all stakeholders and the partial states that self-reference the observation of the stakeholders. To keep thing simple we will focus on the five subscores of the economic consensus trifecta and discard proof of reflexiveness (PoRx*) and show what needs to be expressed inside the global states to reach consensus for SMC*IEO.   
 
-> There are not more than five musical notes, yet the combinations of these five give rise to more melodies than can ever be heard. 
+> There are not more than five musical notes, yet the combinations of these five give rise to more melodies than can ever be heard.Sun Tzu
 
 > There are not more than five primary colors, yet in combination
-> they produce more hues than can ever be seen.
+> they produce more hues than can ever be seen.Sun Tzu
 
 > There are not more than five cardinal tastes, yet combinations of
-> them yield more flavors than can ever be tasted.” 
+> them yield more flavors than can ever be tasted.”Sun Tzu 
 
     
 
