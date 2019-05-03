@@ -102,8 +102,9 @@ Inside any consensus, we have two states, the global states that express the gen
 **Proof of Distribution;** white list certain actor like broker-dealer, regulator, exchange, custodian, etc...trust as to be universally distributed to be effective.  
 * Corporate stock certificate localization with the country and states legislation for compliance
 * Local states regulator to enforce rule and compliance
-* Broker-dealer with regulatory states license to do business 
-* Primary market or secondary market exchange depending on the corporation maturity.  
+* Broker-dealer with regulatory states license to do business on a crowdfunding portal or exchange 
+* Primary market or secondary market exchange depending on the corporation maturity.
+* Crowdfunding platform     
 
 ### Technology  
   
