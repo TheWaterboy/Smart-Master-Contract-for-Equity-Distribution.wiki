@@ -78,7 +78,7 @@ Inside any consensus, we have two states, the global states that express the gen
 > There are not more than five cardinal tastes, yet combinations of
 > them yield more flavors than can ever be tasted.”
 
-**Proof of Importance **; refer to what matter for stakeholders to enable a comprehensive workflow with a common global view that should be shared with all stakeholders.
+**Proof of Importance;** refer to what matter for stakeholders to enable a comprehensive workflow with a common global view that should be shared with all stakeholders.
 * Time duration SMC*IEO (4 years) 
 * Cap table for quarterly share_% distribution 
 * Share class structure with voting power
