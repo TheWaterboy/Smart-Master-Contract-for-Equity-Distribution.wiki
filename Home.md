@@ -103,7 +103,9 @@ Inside any consensus, we have two states, the global states that express the gen
 * Corporate stock certificate localization with the country and states legislation for compliance
 * Local states regulator to enforce rule and compliance
 * Broker-dealer with regulatory states license to do business 
-* Primary market or secondary market exchange depending on the corporation maturity.   
+* Primary market or secondary market exchange depending on the corporation maturity.  
+
+### Technology  
   
     
 
