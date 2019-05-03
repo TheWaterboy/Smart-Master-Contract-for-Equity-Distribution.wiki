@@ -107,7 +107,7 @@ Inside any consensus, we have two states, the global states that express the gen
 * Crowdfunding platform     
 
 ### Technology  
-  We plan to use a private distributed ledger technology solution (DLTs) that have node whitelisting solution with compliance in mind to distribute the token, as for now, we don't think that public blockchain solution could be a good fit but that could be open to debate in the near future may be a hybrid solution (private/public) could be feasible. The leading DLTs platform for the token is [Corda](http://www.corda.net/) and [Quorum](https://www.goquorum.com/), we focus on those two platforms because some standard is currently in development like [EIP 1450: ERC-1450](https://ethereum-magicians.org/t/erc-1400-and-erc-1410-security-token-and-partially-fungible-token/1314) and [ERC-1450](http://eips.ethereum.org/EIPS/eip-1450).
+  We plan to use a private distributed ledger technology solution (DLTs) that have node whitelisting solution with compliance in mind to distribute the token, as for now, we don't think that public blockchain solution could be a good fit but that could be open to debate in the near future may be a hybrid solution (private/public) could be feasible. The leading DLTs platform for the token is [Corda](http://www.corda.net/) and [Quorum](https://www.goquorum.com/), we focus on those two platforms because some standard is currently in development like [ERC-1400](https://github.com/ethereum/EIPs/issues/1411) and [ERC-1450](http://eips.ethereum.org/EIPS/eip-1450).
     
 
 
