@@ -85,13 +85,13 @@ Inside any consensus, we have two states, the global states that express the gen
 * Other proxies like dividend, poison pill, etc..
 * Board meeting schedule with voting rights
 
-**Proof of Value;** is a reference to the energy flow deployed per work unit by the participant to capture the space set in motion reflexive with Festo mission statement aka the (proof of importance) what matters to stakeholders.
+**Proof of Value;** is a reference to the energy flow deployed per work unit by the participant to capture the space set in motion reflexive with the corporate mission statement.
 
 **Proof of Activity;** all stakeholders has to contribute a purposeful activity on the network to capture the value in space and time that contribute to the emotional states of the network.
 
 **Proof of Randomness;** uncertainty principle is the only certainty, inside any distributed protocol we always have a random variable into our blind spot, the best we could do is to leverage this random variable to reduce the influence on observation.
 
-**Proof of Distribution;** in a nutshell, we centralize the mission, decentralize the workflow and distribute the input/output inside a constant feedback loop to enforce the bias.  
+**Proof of Distribution;** white list certain actor like broker-dealer, regulator, exchange, custodian, etc...trust as to be universally distributed to be effective.  
 
     
 
