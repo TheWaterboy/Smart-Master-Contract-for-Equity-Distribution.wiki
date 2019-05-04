@@ -109,7 +109,7 @@ Inside any consensus, we have two states, the global states that express the gen
 ### Technology  
   We plan to use a private distributed ledger technology solution (DLTs) that have node whitelisting solution with compliance in mind to distribute the token, as for now, we don't think that public blockchain solution could be a good fit but that could be open to debate in the near future may be a hybrid solution (private/public) could be feasible. The leading DLTs platform for the token is [Corda](http://www.corda.net/) and [Quorum](https://www.goquorum.com/), we focus on those two platforms because some standard is currently in development like [ERC-1400](https://github.com/ethereum/EIPs/issues/1411) and [ERC-1450](http://eips.ethereum.org/EIPS/eip-1450).
     
-**Recap:** As for the [https://github.com/ethereum/EIPs/issues/1411](https://hackernoon.com/the-security-token-standard-bc07409947ae) solution for MCS*IEO the main benefit is > predictability, stakeholders know ahead of time the share_% that will be distributed to the selected stakeholders, > transparency with DLTs every market actor as access to the ledger and can validate ledger update in real time, reducing market risk and compliance cost for database management, reliability 
+**Recap:** As for the [security token standard ](https://hackernoon.com/the-security-token-standard-bc07409947ae)solution for MCS*IEO the main benefit is > predictability, stakeholders know ahead of time the share_% that will be distributed to the selected stakeholders, > transparency with DLTs every market actor as access to the ledger and can validate ledger update in real time, reducing market risk and compliance cost for database management, reliability 
 blind spot   
 
 
