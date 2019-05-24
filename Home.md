@@ -92,8 +92,8 @@ Inside any consensus, we have two states, the global states that express the gen
 
 
 **Proof of Activity;** all stakeholders has to contribute a purposeful activity on the network to capture the value in space and time that contribute to the emotional states of the network.
-* Hearing process starts at 2s years for next MC* rollout 
-* Voting process finish at the 3rd years for next MC* rollout
+* Hearing process starts at 2s years for next SMC* rollout 
+* Voting process finish at the 3rd years for next SMC* rollout
 * Other proxies, ex; poison pill to resist the hostile take over bid  
 * At the 4th year, the next MC* rollout start with is new business logic
 
