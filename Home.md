@@ -95,7 +95,7 @@ Inside any consensus, we have two states, the global states that express the gen
 * Hearing process starts at 2s years for next SMC* rollout 
 * Voting process finish at the 3rd years for next SMC* rollout
 * Other proxies, ex; poison pill to resist the hostile take over bid  
-* At the 4th year, the next MC* rollout start with is new business logic
+* At the 4th year, the next SMC* rollout start with is new business logic
 
 **Proof of Randomness;** uncertainty principle is the only certainty, inside any distributed protocol we always have a random variable into our blind spot, the best we could do is to leverage this random variable to reduce the influence on observation.
 
