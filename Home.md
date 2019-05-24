@@ -113,6 +113,8 @@ Inside any consensus, we have two states, the global states that express the gen
 
 **Blind spot: ** Regulation is by far the biggest blind spot, our main motivation to do SMC*IEO is to improve the gig economy business model which is totally unfair for the contractor, currently securities law prohibits private companies from giving equity to anyone other than employees and investors. The good news [Air BnB is onboard and understands the true meaning of the sharing economy](https://www.cbsnews.com/news/airbnb-wants-to-give-shares-in-its-business-to-hosts/), the regulator would receive a tone of pressure to change those outdated rule this year or early next year.         
 
+## Architecture
+
 
 
 
